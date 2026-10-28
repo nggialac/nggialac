@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Lac</h1>
-<h3 align="center">A passionate backend engineer from Vietnam</h3>
+<h3 align="center">A backend engineer part-time from Vietnam</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=nggialac&label=Profile%20views&color=0e75b6&style=flat" alt="nggialac" /> </p>
 
@@ -8,8 +8,6 @@
 - 📫 How to reach me **nggialac99@gmail.com**
 
 - 📄 Know about my experiences: ~ a year of Backend engineer
-
-- ⚡ Fun fact **I wanna learn everythings**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
